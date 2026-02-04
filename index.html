@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TuteDude – HTML Learning Demo Page</title>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to <mark>TuteDude</mark></h1>
+    <p>
+        TuteDude is a platform to <em>learn</em> and 
+        <strong>grow your skills</strong> in web development.
+    </p>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#menu">Menu</a> |
+        <a href="#trivia">Trivia</a> |
+        <a href="#extras">Extras</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <figure>
+        <img src="https://via.placeholder.com/600x200" alt="TuteDude Banner">
+        <figcaption>Learn Web Development with TuteDude</figcaption>
+    </figure>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About TuteDude</h2>
+    <article>
+        <p>
+            <abbr title="TuteDude">TD</abbr> was founded in 
+            <time datetime="2020">2020</time> to help students learn 
+            <strong>modern tech skills</strong>.
+        </p>
+    </article>
+
+    <blockquote>
+        "Learning never exhausts the mind."
+        <cite>- Leonardo da Vinci</cite>
+    </blockquote>
+</section>
+
+<section id="menu">
+    <h2>Courses Menu</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Course</th>
+                <th>Duration</th>
+                <th>Details</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>4 Weeks</td>
+                <td>
+                    <table border="1">
+                        <tr>
+                            <th>Topic</th>
+                            <th>Hours</th>
+                        </tr>
+                        <tr>
+                            <td>Basics</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>Forms</td>
+                            <td>6</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>PHP</td>
+                <td>6 Weeks</td>
+                <td>
+                    <table border="1">
+                        <tr>
+                            <th>Topic</th>
+                            <th>Hours</th>
+                        </tr>
+                        <tr>
+                            <td>Core PHP</td>
+                            <td>12</td>
+                        </tr>
+                        <tr>
+                            <td>MySQL</td>
+                            <td>8</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">More courses coming soon!</td>
+            </tr>
+        </tfoot>
+    </table>
+</section>
+
+<section id="trivia">
+    <h2>Trivia</h2>
+
+    <aside>
+        <details>
+            <summary>Did you know?</summary>
+            <p>HTML stands for HyperText Markup Language.</p>
+        </details>
+    </aside>
+</section>
+
+<section id="extras">
+    <h2>Extras</h2>
+
+    <h3>Audio</h3>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h3>Video</h3>
+    <video width="300" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</section>
+
+<section id="feedback">
+    <h2>Feedback Form</h2>
+
+    <form>
+        <fieldset>
+            <legend>User Feedback</legend>
+
+            <label>Name:</label><br>
+            <input type="text" name="name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Course Interested:</label><br>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>PHP</option>
+            </select><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="4" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Submit">
+        </fieldset>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <address>
+        Contact us at: support@tutedude.com
+    </address>
+    <p>
+        &copy; <time datetime="2026">2026</time> TuteDude
+    </p>
+</footer>
+
+</body>
+</html>
